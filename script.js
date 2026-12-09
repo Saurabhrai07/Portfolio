@@ -76,7 +76,7 @@
   }
   function syncThemeColor() {
     if (themeColorMeta) {
-      themeColorMeta.setAttribute("content", currentTheme() === "dark" ? "#070b0f" : "#f6f8f7");
+      themeColorMeta.setAttribute("content", currentTheme() === "dark" ? "#14100d" : "#fbf6ef");
     }
   }
   function applyTheme(theme) {
@@ -191,7 +191,7 @@
           }
         });
       },
-      { threshold: 0.12, rootMargin: "0px 0px -8% 0px" }
+      { threshold: 0, rootMargin: "9999px 0px -6% 0px" }
     );
     reveals.forEach(function (el) { revealObserver.observe(el); });
   } else {
