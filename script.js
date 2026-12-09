@@ -76,7 +76,7 @@
   }
   function syncThemeColor() {
     if (themeColorMeta) {
-      themeColorMeta.setAttribute("content", currentTheme() === "dark" ? "#14100d" : "#fbf6ef");
+      themeColorMeta.setAttribute("content", currentTheme() === "dark" ? "#14100d" : "#e7dccb");
     }
   }
   function applyTheme(theme) {
